@@ -1,0 +1,27 @@
+{
+    "name": "edge264",
+    "version": "1.0.0",
+    "description": "H.264 decoder (edge264)",
+    "filters": [
+        "edge264"
+    ],
+    "help": "This filter decodes H.264/AVC through edge264: Constrained Baseline, Main and High profiles, progressive, 8-bit 4:2:0.",
+    "support": [
+        "video"
+    ],
+    "sources": "https://codeload.github.com/Bevara/edge264/zip/refs/heads/main",
+    "filter_source": {
+        "edge264": "dec_edge264.c"
+    },
+    "Format": [
+        "AVC"
+    ],
+    "using": [
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "licence-required",
+        "note": "H.264/AVC: Via LA",
+        "checked": "2026-12-20"
+    }
+}
