@@ -17,7 +17,8 @@
         "AVC"
     ],
     "using": [
-        "mm_solver_1.0.9"
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.15"
     ],
     "patents": {
         "status": "licence-required",
